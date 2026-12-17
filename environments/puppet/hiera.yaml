@@ -94,6 +94,7 @@ hierarchy:
     paths:
     - "simp_config_settings.yaml"
     - "scenarios/%{::simp_scenario}.yaml"
+    - "os/%{facts.os.family}-%{facts.os.release.major}.yaml"
 
   # Compliance profiles from the Compliance Engine (simp/compliance_engine).
   # Profiles are listed in `compliance_engine::enforcement`; the SIMP
